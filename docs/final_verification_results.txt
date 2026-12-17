@@ -1,0 +1,52 @@
+==========================================
+2x2 SYSTOLIC ARRAY - UVM VERIFICATION
+==========================================
+Simulator:
+Verilator 5.052 2026-09-05 rev v5.052
+
+Scoreboard and coverage:
+UVM_INFO ../tb/systolic_array_2x2_coverage.svh(171) @ 1215000: uvm_test_top.env.coverage [COV_SUMMARY] Functional Coverage: 100.00% (40/40 bins); Transactions sampled=18
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(47) @ 1215000: uvm_test_top.env.scoreboard [SB_SUMMARY] Scoreboard summary: PASS=18 FAIL=0
+[COV_SUMMARY]     1
+[SB_SUMMARY]     1
+
+Latest regression:
+
+Control checks:
+UVM_INFO ../tb/systolic_array_2x2_test.svh(32) @ 60000: uvm_test_top [RESET_IDLE_PASS] Idle synchronous reset cleared control and accumulator outputs
+UVM_INFO ../tb/systolic_array_2x2_test.svh(58) @ 156000: uvm_test_top [BUSY_START_PASS] DUT remained busy after an injected start pulse
+UVM_INFO ../tb/systolic_array_2x2_test.svh(87) @ 226000: uvm_test_top [RESET_INFLIGHT_PASS] In-flight reset aborted operation and cleared outputs
+[BUSY_START_PASS]     1
+[RESET_IDLE_PASS]     1
+[RESET_INFLIGHT_PASS]     1
+UVM_INFO ../tb/systolic_array_2x2_test.svh(32) @ 60000: uvm_test_top [RESET_IDLE_PASS] Idle synchronous reset cleared control and accumulator outputs
+UVM_INFO ../tb/systolic_array_2x2_test.svh(58) @ 156000: uvm_test_top [BUSY_START_PASS] DUT remained busy after an injected start pulse
+UVM_INFO ../tb/systolic_array_2x2_test.svh(87) @ 226000: uvm_test_top [RESET_INFLIGHT_PASS] In-flight reset aborted operation and cleared outputs
+[BUSY_START_PASS]     1
+[RESET_IDLE_PASS]     1
+[RESET_INFLIGHT_PASS]     1
+UVM_INFO ../tb/systolic_array_2x2_test.svh(32) @ 60000: uvm_test_top [RESET_IDLE_PASS] Idle synchronous reset cleared control and accumulator outputs
+UVM_INFO ../tb/systolic_array_2x2_test.svh(58) @ 156000: uvm_test_top [BUSY_START_PASS] DUT remained busy after an injected start pulse
+UVM_INFO ../tb/systolic_array_2x2_test.svh(87) @ 226000: uvm_test_top [RESET_INFLIGHT_PASS] In-flight reset aborted operation and cleared outputs
+[BUSY_START_PASS]     1
+[RESET_IDLE_PASS]     1
+[RESET_INFLIGHT_PASS]     1
+UVM_INFO ../tb/systolic_array_2x2_test.svh(32) @ 60000: uvm_test_top [RESET_IDLE_PASS] Idle synchronous reset cleared control and accumulator outputs
+UVM_INFO ../tb/systolic_array_2x2_test.svh(58) @ 156000: uvm_test_top [BUSY_START_PASS] DUT remained busy after an injected start pulse
+UVM_INFO ../tb/systolic_array_2x2_test.svh(87) @ 226000: uvm_test_top [RESET_INFLIGHT_PASS] In-flight reset aborted operation and cleared outputs
+[BUSY_START_PASS]     1
+[RESET_IDLE_PASS]     1
+[RESET_INFLIGHT_PASS]     1
+UVM_INFO ../tb/systolic_array_2x2_test.svh(32) @ 60000: uvm_test_top [RESET_IDLE_PASS] Idle synchronous reset cleared control and accumulator outputs
+UVM_INFO ../tb/systolic_array_2x2_test.svh(58) @ 156000: uvm_test_top [BUSY_START_PASS] DUT remained busy after an injected start pulse
+UVM_INFO ../tb/systolic_array_2x2_test.svh(87) @ 226000: uvm_test_top [RESET_INFLIGHT_PASS] In-flight reset aborted operation and cleared outputs
+[BUSY_START_PASS]     1
+[RESET_IDLE_PASS]     1
+[RESET_INFLIGHT_PASS]     1
+UVM_INFO ../tb/systolic_array_2x2_test.svh(32) @ 60000: uvm_test_top [RESET_IDLE_PASS] Idle synchronous reset cleared control and accumulator outputs
+UVM_INFO ../tb/systolic_array_2x2_test.svh(58) @ 156000: uvm_test_top [BUSY_START_PASS] DUT remained busy after an injected start pulse
+UVM_INFO ../tb/systolic_array_2x2_test.svh(87) @ 226000: uvm_test_top [RESET_INFLIGHT_PASS] In-flight reset aborted operation and cleared outputs
+[BUSY_START_PASS]     1
+[RESET_IDLE_PASS]     1
+[RESET_INFLIGHT_PASS]     1
+==========================================

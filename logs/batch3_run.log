@@ -1,0 +1,128 @@
+[SVA] 8 assertion properties enabled
+UVM_INFO /home/kaivs/uvm-verilator/src/base/uvm_root.svh(457) @ 0: reporter [UVM/RELNOTES] 
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  This implementation of the UVM Library deviates from the 1800.2-2020
+  standard.  See the DEVIATIONS.md file contained in the release
+  for more details.
+
+----------------------------------------------------------------
+Accellera:1800.2:UVM:2020.3.2
+
+All copyright owners for this kit are listed in NOTICE.txt
+All Rights Reserved Worldwide
+----------------------------------------------------------------
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_WARNING /home/kaivs/uvm-verilator/src/base/uvm_test_runner.svh(207) @ 0: reporter [NO_DPI_USED] We are thinking of removing support for UVM_NO_DPI.  Please try this test without it and evaluate the impact
+UVM_INFO @ 0: reporter [RNTST] Running test systolic_array_2x2_test...
+UVM_INFO /home/kaivs/uvm-verilator/src/base/uvm_traversal.svh(345) @ 0: reporter [UVM/COMP/NAMECHECK] This implementation of the component name checks requires DPI to be enabled
+UVM_WARNING /home/kaivs/uvm-verilator/src/base/uvm_traversal.svh(314) @ 0: reporter [NO_VISIT_CHECK] Because UVM_REGEX_NO_DPI is defined, no uvm component name constraints will be checked
+UVM_INFO ../tb/systolic_array_2x2_test.svh(102) @ 0: uvm_test_top [TEST_START] Batch 4: reset, busy-start, recovery, corner and random tests
+UVM_INFO ../tb/systolic_array_2x2_test.svh(32) @ 60000: uvm_test_top [RESET_IDLE_PASS] Idle synchronous reset cleared control and accumulator outputs
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 120000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 125000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ 19, 22 ],[ 43, 50 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 125000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 1: expected/actual C=[[ 19,22 ],[ 43,50 ]]
+UVM_INFO ../tb/systolic_array_2x2_sequence.svh(21) @ 125000: uvm_test_top.env.agent.sequencer@@directed_seq [SEQ_DIRECTED] Submitted A=[[1,2],[3,4]], B=[[5,6],[7,8]]
+UVM_INFO ../tb/systolic_array_2x2_test.svh(58) @ 156000: uvm_test_top [BUSY_START_PASS] DUT remained busy after an injected start pulse
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 180000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 185000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ 19, 22 ],[ 43, 50 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 185000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 2: expected/actual C=[[ 19,22 ],[ 43,50 ]]
+UVM_INFO ../tb/systolic_array_2x2_sequence.svh(21) @ 185000: uvm_test_top.env.agent.sequencer@@busy_start_seq [SEQ_DIRECTED] Submitted A=[[1,2],[3,4]], B=[[5,6],[7,8]]
+UVM_INFO ../tb/systolic_array_2x2_test.svh(78) @ 206000: uvm_test_top [RESET_INFLIGHT] Asserted synchronous reset during active computation
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(46) @ 210000: uvm_test_top.env.agent.driver [DRV_ABORT] Transaction aborted by synchronous reset; no completion expected
+UVM_INFO ../tb/systolic_array_2x2_sequence.svh(21) @ 215000: uvm_test_top.env.agent.sequencer@@reset_abort_seq [SEQ_DIRECTED] Submitted A=[[1,2],[3,4]], B=[[5,6],[7,8]]
+UVM_INFO ../tb/systolic_array_2x2_test.svh(87) @ 226000: uvm_test_top [RESET_INFLIGHT_PASS] In-flight reset aborted operation and cleared outputs
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 280000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 285000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ 19, 22 ],[ 43, 50 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 285000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 3: expected/actual C=[[ 19,22 ],[ 43,50 ]]
+UVM_INFO ../tb/systolic_array_2x2_sequence.svh(21) @ 285000: uvm_test_top.env.agent.sequencer@@recovery_seq [SEQ_DIRECTED] Submitted A=[[1,2],[3,4]], B=[[5,6],[7,8]]
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 340000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 345000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ 0, 0 ],[ 0, 0 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 345000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 4: expected/actual C=[[ 0,0 ],[ 0,0 ]]
+UVM_INFO ../tb/systolic_array_2x2_corner_sequence.svh(17) @ 345000: uvm_test_top.env.agent.sequencer@@corner_seq [CORNER_SEQ] Completed corner case: all_zero
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 400000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 405000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ 32258, 32258 ],[ 32258, 32258 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 405000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 5: expected/actual C=[[ 32258,32258 ],[ 32258,32258 ]]
+UVM_INFO ../tb/systolic_array_2x2_corner_sequence.svh(17) @ 405000: uvm_test_top.env.agent.sequencer@@corner_seq [CORNER_SEQ] Completed corner case: all_max_pos
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 460000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 465000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ 32768, 32768 ],[ 32768, 32768 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 465000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 6: expected/actual C=[[ 32768,32768 ],[ 32768,32768 ]]
+UVM_INFO ../tb/systolic_array_2x2_corner_sequence.svh(17) @ 465000: uvm_test_top.env.agent.sequencer@@corner_seq [CORNER_SEQ] Completed corner case: all_min_neg
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 520000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 525000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ -16129, 16257 ],[ -126, 127 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 525000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 7: expected/actual C=[[ -16129,16257 ],[ -126,127 ]]
+UVM_INFO ../tb/systolic_array_2x2_corner_sequence.svh(17) @ 525000: uvm_test_top.env.agent.sequencer@@corner_seq [CORNER_SEQ] Completed corner case: mixed_sign
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 580000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 585000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ -128, 127 ],[ 127, -128 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 585000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 8: expected/actual C=[[ -128,127 ],[ 127,-128 ]]
+UVM_INFO ../tb/systolic_array_2x2_corner_sequence.svh(17) @ 585000: uvm_test_top.env.agent.sequencer@@corner_seq [CORNER_SEQ] Completed corner case: identity_like
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 640000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 645000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ -2729, 1058 ],[ 3595, -2950 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 645000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 9: expected/actual C=[[ -2729,1058 ],[ 3595,-2950 ]]
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 700000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 705000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ 18, 9796 ],[ 5610, -6441 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 705000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 10: expected/actual C=[[ 18,9796 ],[ 5610,-6441 ]]
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 760000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 765000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ 2124, -1360 ],[ 6948, -6591 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 765000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 11: expected/actual C=[[ 2124,-1360 ],[ 6948,-6591 ]]
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 820000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 825000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ -860, 568 ],[ 5490, 1597 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 825000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 12: expected/actual C=[[ -860,568 ],[ 5490,1597 ]]
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 880000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 885000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ 3501, 3882 ],[ 5734, 7963 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 885000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 13: expected/actual C=[[ 3501,3882 ],[ 5734,7963 ]]
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 940000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 945000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ -920, 355 ],[ 2323, -1298 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 945000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 14: expected/actual C=[[ -920,355 ],[ 2323,-1298 ]]
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 1000000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 1005000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ 3433, 6578 ],[ 11612, 9108 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 1005000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 15: expected/actual C=[[ 3433,6578 ],[ 11612,9108 ]]
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 1060000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 1065000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ 562, 4082 ],[ 1996, 356 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 1065000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 16: expected/actual C=[[ 562,4082 ],[ 1996,356 ]]
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 1120000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 1125000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ -15206, 16596 ],[ -19398, 20898 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 1125000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 17: expected/actual C=[[ -15206,16596 ],[ -19398,20898 ]]
+UVM_INFO ../tb/systolic_array_2x2_driver.svh(49) @ 1180000: uvm_test_top.env.agent.driver [DRV_DONE] DUT completed transaction
+UVM_INFO ../tb/systolic_array_2x2_monitor.svh(62) @ 1185000: uvm_test_top.env.agent.monitor [MON_DONE] Observed C=[[ 2245, 1275 ],[ 2893, 12375 ]]
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(32) @ 1185000: uvm_test_top.env.scoreboard [SB_PASS] PASS txn 18: expected/actual C=[[ 2245,1275 ],[ 2893,12375 ]]
+UVM_INFO ../tb/systolic_array_2x2_random_sequence.svh(22) @ 1185000: uvm_test_top.env.agent.sequencer@@random_seq [RANDOM_SEQ] Submitted 10 seeded pseudo-random transactions
+UVM_INFO ../tb/systolic_array_2x2_test.svh(137) @ 1215000: uvm_test_top [TEST_DONE] Batch 4 control and arithmetic scenarios completed
+UVM_INFO ../tb/systolic_array_2x2_coverage.svh(171) @ 1215000: uvm_test_top.env.coverage [COV_SUMMARY] Functional Coverage: 100.00% (40/40 bins); Transactions sampled=18
+UVM_INFO ../tb/systolic_array_2x2_scoreboard.svh(47) @ 1215000: uvm_test_top.env.scoreboard [SB_SUMMARY] Scoreboard summary: PASS=18 FAIL=0
+UVM_INFO /home/kaivs/uvm-verilator/src/base/uvm_report_server.svh(1009) @ 1215000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   76
+UVM_WARNING :    2
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[BUSY_START_PASS]     1
+[CORNER_SEQ]     5
+[COV_SUMMARY]     1
+[DRV_ABORT]     1
+[DRV_DONE]    18
+[MON_DONE]    18
+[NO_DPI_USED]     1
+[NO_VISIT_CHECK]     1
+[RANDOM_SEQ]     1
+[RESET_IDLE_PASS]     1
+[RESET_INFLIGHT]     1
+[RESET_INFLIGHT_PASS]     1
+[RNTST]     1
+[SB_PASS]    18
+[SB_SUMMARY]     1
+[SEQ_DIRECTED]     4
+[TEST_DONE]     1
+[TEST_START]     1
+[UVM/COMP/NAMECHECK]     1
+[UVM/RELNOTES]     1
+
+- /home/kaivs/uvm-verilator/src/base/uvm_test_runner.svh:297: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.052 2026-09-05
+- Verilator: $finish at 1us; walltime 0.028 s; speed 43.323 us/s
+- Verilator: cpu 0.028 s on 1 threads; allocated 19 MB

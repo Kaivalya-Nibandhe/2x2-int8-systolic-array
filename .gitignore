@@ -1,0 +1,30 @@
+# Verilator generated files
+obj_dir/
+sim/obj_dir/
+*.o
+*.a
+
+# Waveforms and simulator output
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.wlf
+*.vpd
+
+# Coverage database generated during simulation
+*.ucdb
+*.coverage
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+sim/coverage.dat
