@@ -208,3 +208,20 @@ Developed as an academic RTL design and design verification project.
 ## License
 
 Released under the MIT License.
+
+## Simulation Waveform
+
+The waveform below was generated using the project's
+SystemVerilog RTL and UVM-style verification environment
+with Verilator tracing enabled.
+
+It illustrates:
+
+- Input matrix values
+- PE valid signals
+- Accumulator outputs
+- Clock and reset behavior
+- Start, busy and done control signals
+- Computation cycle progression
+
+![2x2 Systolic Array Simulation Waveform](docs/images/simulation_waveform.png)
